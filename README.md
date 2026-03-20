@@ -1,16 +1,28 @@
-## Hi there 👋
+# Hi, I'm Edward 👋
 
-<!--
-**Superbia133/Superbia133** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a Computer Science student focused on full-stack web development. I enjoy building applications and improving my problem-solving skills.
 
-Here are some ideas to get you started:
+## 🚀 Skills & Technologies
+- JavaScript
+- Node.js
+- MongoDB
+- PostgreSQL
+- HTML & CSS
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📂 Projects
+
+### Contacts API
+Built a full CRUD API using Node.js and MongoDB with Swagger documentation.
+
+### Chamber of Commerce Website
+Created a responsive website with dynamic business directory features.
+
+### Green Trails Website
+Improved performance using optimized images and better loading techniques.
+
+## 📊 GitHub Stats
+Check below for my activity and contributions.
+
+---
+
+Thanks for checking out my profile!
